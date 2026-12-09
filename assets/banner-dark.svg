@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="204" viewBox="0 0 880 204" role="img" aria-label="edisonchen6six6 — AI-major student building an AI agent team that ships real client work">
+  <rect x="0.5" y="0.5" width="879" height="203" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Subtle architectural corner ticks -->
+  <path d="M18 14 H28 M18 14 V24" stroke="#30363D" stroke-width="1" fill="none"/>
+  <path d="M862 14 H852 M862 14 V24" stroke="#30363D" stroke-width="1" fill="none"/>
+  <path d="M18 190 H28 M18 190 V180" stroke="#30363D" stroke-width="1" fill="none"/>
+  <path d="M862 190 H852 M862 190 V180" stroke="#30363D" stroke-width="1" fill="none"/>
+
+  <!-- Top metadata bar -->
+  <circle cx="42" cy="37" r="4" fill="#3FB950"/>
+  <text x="54" y="41" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">BUILDING IN PUBLIC · AI AGENT WORKFLOWS</text>
+  <text x="838" y="41" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">SPEC 01 // SHIPPING</text>
+
+  <!-- Identity & one-line positioning -->
+  <text x="38" y="82" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">edisonchen6six6</text>
+  <text x="38" y="109" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Multi-agent delivery pipelines · Design token tooling · Local-first apps &amp; WebGL</text>
+
+  <!-- Horizontal rule -->
+  <line x1="38" y1="128" x2="842" y2="128" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Four-stage shipping pipeline -->
+  <!-- Stage 01 -->
+  <rect x="38" y="143" width="174" height="38" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="52" y="159" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">01 / INTAKE</text>
+  <text x="52" y="173" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Spec &amp; Reference Audit</text>
+
+  <!-- Arrow 1 -->
+  <line x1="212" y1="162" x2="244" y2="162" stroke="#484F58" stroke-width="1"/>
+  <polyline points="239,158 244,162 239,166" fill="none" stroke="#484F58" stroke-width="1"/>
+
+  <!-- Stage 02 -->
+  <rect x="248" y="143" width="174" height="38" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="262" y="159" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">02 / SYSTEM</text>
+  <text x="262" y="173" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Design Token Compile</text>
+
+  <!-- Arrow 2 -->
+  <line x1="422" y1="162" x2="454" y2="162" stroke="#484F58" stroke-width="1"/>
+  <polyline points="449,158 454,162 449,166" fill="none" stroke="#484F58" stroke-width="1"/>
+
+  <!-- Stage 03 -->
+  <rect x="458" y="143" width="174" height="38" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="472" y="159" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">03 / BUILD</text>
+  <text x="472" y="173" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Agent Code &amp; QA Gate</text>
+
+  <!-- Arrow 3 -->
+  <line x1="632" y1="162" x2="664" y2="162" stroke="#484F58" stroke-width="1"/>
+  <polyline points="659,158 664,162 659,166" fill="none" stroke="#484F58" stroke-width="1"/>
+
+  <!-- Stage 04 -->
+  <rect x="668" y="143" width="174" height="38" rx="4" fill="#F0F6FC" stroke="#F0F6FC" stroke-width="1"/>
+  <text x="682" y="159" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">04 / DELIVERY</text>
+  <text x="682" y="173" fill="#0D1117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Verified Client Ship</text>
+</svg>
